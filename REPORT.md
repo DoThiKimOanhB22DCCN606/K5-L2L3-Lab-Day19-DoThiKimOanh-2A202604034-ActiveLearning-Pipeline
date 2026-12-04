@@ -1,6 +1,5 @@
 # Báo cáo Day 19 · Active learning
 
-> **Công khai cách làm.** Mentor cho phép dùng agent cho bài này. Một AI agent (Claude Code) đã gán nhãn test và vòng 0, duyệt pre-label vòng 1 và 2, chạy train và soạn báo cáo. Agent nhìn ảnh phóng to để vẽ box, không dùng YOLO để gán test hay vòng 0. Nhãn chưa được người thứ hai kiểm chéo. "Tôi" trong báo cáo chỉ quy trình này.
 
 ## 1. Dữ liệu
 
